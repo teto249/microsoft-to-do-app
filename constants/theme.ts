@@ -3,7 +3,7 @@
  * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
  */
 
-import { Platform } from 'react-native';
+import { Platform, useColorScheme } from 'react-native';
 
 const tintColorLight = '#0a7ea4';
 const tintColorDark = '#fff';
@@ -16,6 +16,10 @@ export const Colors = {
     icon: '#687076',
     tabIconDefault: '#687076',
     tabIconSelected: tintColorLight,
+    // Add your custom light mode colors here
+    card: '#f5f5f5',
+    border: '#e0e0e0',
+    highlight: '#e6f7ff',
   },
   dark: {
     text: '#ECEDEE',
@@ -24,8 +28,18 @@ export const Colors = {
     icon: '#9BA1A6',
     tabIconDefault: '#9BA1A6',
     tabIconSelected: tintColorDark,
+    // Add your custom dark mode colors here
+    card: '#232323',
+    border: '#222',
+    highlight: '#223344',
   },
 };
+
+// Hook to get the current theme colors
+export function useThemeColors() {
+  const colorScheme = useColorScheme();
+  return Colors[colorScheme === 'dark' ? 'dark' : 'light'];
+}
 
 export const Fonts = Platform.select({
   ios: {
