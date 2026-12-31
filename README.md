@@ -1,50 +1,35 @@
-# Welcome to your Expo app 👋
+# To-Do App (React Native)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A mobile to-do app for iOS and Android, inspired by Microsoft To Do. Built with React Native and Expo.
 
-## Get started
+<p>
+  <img src="shots/WhatsApp%20Image%202026-01-01%20at%2016.47.09.jpeg" width="200" alt="Lists menu" />
+  <img src="shots/WhatsApp%20Image%202026-01-01%20at%2016.47.10.jpeg" width="200" alt="My Day screen" />
+  <img src="shots/WhatsApp%20Image%202026-01-01%20at%2016.47.12.jpeg" width="200" alt="All tasks screen" />
+  <img src="shots/WhatsApp%20Image%202026-01-01%20at%2016.47.13.jpeg" width="200" alt="Planned screen" />
+</p>
 
-1. Install dependencies
+## Features
 
-   ```bash
-   npm install
-   ```
+- Separate lists: My Day, Important, Planned, Assigned to Me and all tasks
+- Add tasks and mark them as completed
+- Light and dark appearance
 
-2. Start the app
+## Built with
 
-   ```bash
-   npx expo start
-   ```
+React Native, Expo, React Navigation, Zustand
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## Run it
 
 ```bash
-npm run reset-project
+npm install
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Then open it in Expo Go, an Android emulator or an iOS simulator.
 
-## Learn more
+## Project structure
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- `screens`: one file per list
+- `components`: shared interface parts
+- `store/TasksStore.js`: task state, kept in memory while the app is open
